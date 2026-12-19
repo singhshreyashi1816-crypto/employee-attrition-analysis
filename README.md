@@ -17,8 +17,9 @@ Interactive 3-page dashboard on HR data (1,470 employees) showing attrition by d
 
 ## Files
 - Employee_attrition_Dashboard.pbix
-- Design Document
+- [Design Document](Design_Document_Employee_Attrition.docx)
 - Test Results and Defect Log
+- [Summary Report](Summary_Report_Employee_Attrition.docx)
 - 5-page PDF Report
 - Demo video: [https://drive.google.com/file/d/1-67Erj1c31XS7GI6HS42p_uwYpa4QDRx/view?usp=sharing]
 
