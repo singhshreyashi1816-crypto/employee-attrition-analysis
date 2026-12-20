@@ -21,7 +21,7 @@ Interactive 3-page dashboard on HR data (1,470 employees) showing attrition by d
 - Test Results and Defect Log
 - [Summary Report](Summary_Report_Employee_Attrition.docx)
 - 5-page PDF Report
-- Demo video: [https://drive.google.com/file/d/1-67Erj1c31XS7GI6HS42p_uwYpa4QDRx/view?usp=sharing]
+- Demo video: https://drive.google.com/file/d/1-67Erj1c31XS7GI6HS42p_uwYpa4QDRx/view?usp=sharing
 
 ## Tools
 Power BI Desktop, Excel
